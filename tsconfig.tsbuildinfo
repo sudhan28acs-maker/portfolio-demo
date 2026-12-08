@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/main.tsx","./src/components/AchievementsSection.tsx","./src/components/BentoAbout.tsx","./src/components/ContactSection.tsx","./src/components/ExperienceSection.tsx","./src/components/Hero.tsx","./src/components/Navbar.tsx","./src/components/ProjectsSection.tsx","./src/data/portfolioData.ts","./src/hooks/useScrollReveal.ts"],"version":"5.8.3"}
